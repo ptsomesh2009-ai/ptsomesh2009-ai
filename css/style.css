@@ -25,6 +25,11 @@ h1 {
   line-height: 1.12;
 }
 
+svg {
+  max-width: 24px;
+  max-height: 24px;
+}
+
 .site-header {
   display: flex;
   justify-content: space-between;
