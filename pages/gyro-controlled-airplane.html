@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gyro Controlled Airplane | Somesh</title>
+  <meta name="description" content="A wearable ESP32 and accelerometer controller that lets you fly a 3D airplane game by tilting your hand.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Somesh Chandra Pandey</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container article">
+    <p class="eyebrow"><a href="projects.html">&larr; BACK TO PROJECTS</a></p>
+    <h1>Gyro Controlled Airplane</h1>
+    <p class="tagline">Fly a 3D airplane game by tilting your hand.</p>
+
+    <p>Gyro Controlled Airplane is a hardware and software project where a small wearable controller replaces the keyboard and mouse. An ESP32 reads a tilt sensor strapped to my hand, and the browser game turns that tilt into the movement of a jet. Tilt forward and the plane dives, tilt back and it climbs, tilt sideways and it banks.</p>
+
+    <p class="site-links">
+      <a class="button" href="https://github.com/ptsomesh2009-ai/Gyro-with-video-game" target="_blank" rel="noopener noreferrer">View source code on GitHub</a>
+      <a class="button button-secondary" href="#demo">Watch the demo</a>
+    </p>
+
+    <section class="section" id="demo">
+      <h2>Demo video</h2>
+      <p>The left side shows the controller on my hand, and the right side shows the game reacting to it in real time.</p>
+      <video class="demo-video" controls preload="metadata" poster="../assets/projects/gyro/gyro-airplane-poster.jpg">
+        <source src="../assets/videos/gyro-airplane-demo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        <a href="../assets/videos/gyro-airplane-demo.mp4">Download the demo video</a>.
+      </video>
+    </section>
+
+    <section class="section">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Sense.</strong> The accelerometer board gives X, Y and Z readings that change as my hand tilts.</li>
+        <li><strong>Read.</strong> The ESP32 reads those three values and also lights a 10-segment LED bar so I can see the tilt on the hardware itself.</li>
+        <li><strong>Send.</strong> The ESP32 connects to the game in the browser using the Connect ESP32 button and streams the sensor values.</li>
+        <li><strong>Fly.</strong> The game converts the values into pitch and roll for the airplane. The Calibrate button (or the C key) sets the current hand position as neutral.</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>The game</h2>
+      <p>The game is a 3D flying challenge. You steer through yellow rings to score points while avoiding towers and mountains. A live sensor panel in the corner shows the X, Y and Z readings and an artificial-horizon indicator, which made tuning and debugging much easier. Hitting an obstacle ends the run with a final score and a Fly again option.</p>
+
+      <div class="shots">
+        <figure>
+          <img src="../assets/projects/gyro/game-rings.jpg" alt="Gyro airplane game with the jet flying toward gold rings and a mountain" loading="lazy">
+          <figcaption>Flying through rings while avoiding obstacles</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/projects/gyro/game-crash.jpg" alt="Gyro airplane game crash screen showing the final score" loading="lazy">
+          <figcaption>Crash screen with the final score</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Hardware</h2>
+      <ul class="facts">
+        <li><strong>ESP32</strong> development board as the controller brain</li>
+        <li><strong>HW-013 accelerometer</strong> module for the tilt readings</li>
+        <li><strong>10-segment LED bar</strong> to show the tilt level on the device</li>
+        <li><strong>Breadboard and jumper wires</strong> for the prototype, powered over USB</li>
+      </ul>
+
+      <div class="shots shots-small">
+        <figure>
+          <img src="../assets/projects/gyro/hardware-led-bar.jpg" alt="ESP32 breadboard with the LED bar lit up" loading="lazy">
+          <figcaption>LED bar lit while the controller is running</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/projects/gyro/hardware-side-view.jpg" alt="Side view of the breadboard with ESP32, accelerometer and LED bar" loading="lazy">
+          <figcaption>Side view of the full build</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/projects/gyro/hardware-sensor-closeup.jpg" alt="Close-up of the HW-013 accelerometer wired to the breadboard" loading="lazy">
+          <figcaption>Accelerometer close-up</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How I built it</h2>
+      <ol class="steps">
+        <li>Wired the accelerometer and LED bar to the ESP32 on a breadboard.</li>
+        <li>Wrote the ESP32 firmware to read the three axes and drive the LED bar.</li>
+        <li>Built the browser game and added the connection, calibration and sensor panel.</li>
+        <li>Mounted the board on my hand and tuned the tilt response until it felt natural to fly.</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>Source code</h2>
+      <p>The code is not copied on this page. The full project is on GitHub, where you can read it and download it.</p>
+      <p class="site-links">
+        <a class="button" href="https://github.com/ptsomesh2009-ai/Gyro-with-video-game" target="_blank" rel="noopener noreferrer">Open on GitHub</a>
+        <a href="https://github.com/ptsomesh2009-ai/Gyro-with-video-game/archive/refs/heads/main.zip" rel="noopener noreferrer">Download ZIP</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Somesh</span>
+  </footer>
+</body>
+</html>
