@@ -477,3 +477,37 @@ nav {
     grid-template-columns: 1fr;
   }
 }
+
+/* Project article pages */
+.article > .site-links,
+.article .section .site-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+  margin: 18px 0 0;
+}
+
+.demo-video {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin-top: 16px;
+  background: #000;
+  border: 1px solid #ddd;
+}
+
+.steps {
+  max-width: 760px;
+  margin: 8px 0 0;
+  padding-left: 22px;
+}
+
+.steps li {
+  padding: 4px 0;
+}
+
+.project .read-more {
+  margin-top: 10px;
+}
