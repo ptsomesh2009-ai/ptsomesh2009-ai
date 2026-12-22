@@ -19,6 +19,11 @@
     </nav>
   </header>
 
+  <div class="container" style="display:flex; justify-content:flex-end; align-items:center; flex-wrap:wrap; gap:1.5rem; margin-top:0.75rem; margin-bottom:0; padding-top:0; padding-bottom:0;">
+    <div data-lyket-type="like" data-lyket-template="twitter" data-lyket-namespace="somesh-portfolio" data-lyket-id="home-like"></div>
+    <div data-lyket-type="rate" data-lyket-namespace="somesh-portfolio" data-lyket-id="home-rating"></div>
+  </div>
+
   <p class="container" style="text-align:right; font-size:0.85rem; margin-top:0.5rem; margin-bottom:0; padding-top:0; padding-bottom:0;">
     Last updated: <time datetime="2026-12-23">23 December 2026</time>
   </p>
@@ -134,5 +139,7 @@
   </footer>
 
   <script defer src="https://events.vercount.one/js"></script>
+  <!-- Lyket: apni public API key yahan lagayein -->
+  <script src="https://unpkg.com/@lyket/widget@latest/dist/lyket.js?apiKey=acc0dbccce8e557db5ebbe6d605aaa"></script>
 </body>
 </html>
